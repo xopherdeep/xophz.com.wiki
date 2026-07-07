@@ -24,7 +24,3 @@ That infrastructure is already live. The foundational building block is the Blac
 We are early. But the foundation is real.
 
 Dream it. Build it. Pwn it.
-
-Abracadabra,
-
-— Xopher "XP" Pollard 🧞
