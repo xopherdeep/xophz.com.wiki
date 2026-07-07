@@ -25,5 +25,6 @@ We are early. But the foundation is real.
 
 Dream it. Build it. Pwn it.
 
-Abracadabra, 
+Abracadabra,
+
 — Xopher "XP" Pollard 🧞
