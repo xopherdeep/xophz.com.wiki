@@ -1,14 +1,26 @@
-I didn't leave traditional employment out of frustration. I left because I did the math.
+**TL;DR:** I didn't unplug from the corporate matrix because I was mad. I left because I finally calculated the drop rates on my own loot table.
 
-I've been the technician who gets called in to fix the architecture nobody wants to admit is broken. The staff engineer who outpaces the team but can't outpace the org chart. The consultant who knows more about the product than the people who own it. That's a useful role. It pays well. And it has a ceiling.
+*System diagnostic running. Background radiation levels normal.*
 
-The ceiling isn't salary. It's *impact*. When you work for someone else, your best work belongs to them. The systems you design, the teams you build, the problems you solve at 2am, those become their assets. You move on. They don't.
+I’ve been the technician who gets hot-dropped in to fix the legacy architecture nobody wants to admit is permanently corrupted. The staff engineer who maxes out the skill tree but can’t level past the arbitrary level cap of the org chart. The consultant who literally speedruns the product faster than the people who own the IP. That is a useful co-op role. It pays out decent gold. And it has a hard-coded ceiling.
 
-At some point I ran out of patience for that trade.
+The ceiling isn't the salary cap. It's *impact*. When you are grinding on someone else's server, your best work belongs to their save file. 
 
-Building my own things is slower. Messier. Nobody is paying you to figure out the hard parts, you just have to figure them out. But the work compounds *for me* now. Every system I build, every problem I crack, every product I ship is equity I own.
+*Sound of a heavy vault door locking into place.*
 
-I'm not anti-employment. I'm pro-ownership. Those are different things.
+The systems you design, the guilds you build, the game-breaking bugs you patch at 2 AM - those become their permanent buffs. You log off. They keep the stats.
+
+
+
+At some point, I ran out of patience for that fundamentally broken trade window. 
+
+Building my own instances is slower. Messier. You don't have a corporate sponsor funding your repair bills - you just have to figure out the hard parts yourself. But the XP compounds *for me* now. Every system I build, every boss I crack, every product I ship is equity in my own inventory. 
+
+WE WENT FROM FIXING OTHER PEOPLE'S SERVERS TO OWNING THE BARE METAL. 
+
+I'm not anti-employment. I'm pro-ownership. Those are fundamentally different game modes. 
+
+*If I have to explain why building equity is better than grinding dailies for corporate scrip, I'm going to alt-f4 reality.*
 
 ```meta
 title: "Why I Stopped Working for Other People"
