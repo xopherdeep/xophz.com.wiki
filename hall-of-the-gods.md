@@ -1,11 +1,3 @@
----
-title: "Hall of the Gods: Architecture First"
-date: 2026-07-07
-type: article
-tags: [ecosystem, hall-of-the-gods, webwork, architecture, youmeos, infrastructure]
-summary: "Reality is not found; it is forged. Here is the sovereign infrastructure behind the lore."
-crosspost: true
----
 
 Reality is not found; it is forged. When people look at Hall of the Gods, they see community mechanics and digital lore. What they don't see is the foundational building block powering it all: a sovereign, self-healing digital infrastructure.
 
@@ -22,3 +14,11 @@ That infrastructure is already live. The foundational building block is the Blac
 We are early. But the foundation is real. 
 
 Dream it. Build it. Pwn it.
+```meta
+title: "Hall of the Gods: Architecture First"
+date: 2026-07-07
+type: article
+tags: [ecosystem, hall-of-the-gods, webwork, architecture, youmeos, infrastructure]
+summary: "Reality is not found; it is forged. Here is the sovereign infrastructure behind the lore."
+crosspost: true
+```

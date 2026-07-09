@@ -1,11 +1,3 @@
----
-title: "COMPASS: An App Platform for One"
-date: 2026-07-07
-type: article
-tags: [compass, architecture, tools]
-summary: "I built my own internal platform. Not because I had to, because the alternative was chaos."
-crosspost: true
----
 
 Every serious builder eventually hits the same wall: the tools you use don't talk to each other, your projects live in different mental contexts, and context-switching is where productivity goes to die.
 
@@ -18,3 +10,12 @@ The philosophy is Atomic Design taken seriously. Atoms, Molecules, Organisms, Te
 Most people would use Notion or Obsidian or Airtable and stitch them together with integrations. That works until it doesn't. I wanted something that fit *my* brain, the way I think about work, projects, priorities.
 
 So I built it. It runs locally. It's never going down.
+
+```meta
+title: "COMPASS: An App Platform for One"
+date: 2026-07-07
+type: article
+tags: [compass, architecture, tools]
+summary: "I built my own internal platform. Not because I had to, because the alternative was chaos."
+crosspost: true
+```

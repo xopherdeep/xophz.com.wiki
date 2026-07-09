@@ -1,11 +1,3 @@
----
-title: "Atomic Design is a Discipline, Not a Pattern"
-date: 2026-07-07
-type: article
-tags: [atomic-design, architecture, frontend, ai, agentic-workflows]
-summary: "Most teams adopt Atomic Design as a naming convention. That's not what it is. Here is why strict boundaries are the prerequisite for AI-driven development."
-crosspost: true
----
 
 Here's how Atomic Design usually gets implemented: someone names their folders `atoms/`, `molecules/`, and `organisms/`, drops whatever they want in each, and calls it done.
 
@@ -56,3 +48,12 @@ Because the discipline forces **Views** to inject state into **Templates**, the 
 As we move toward spatial operating systems, dynamic digital environments, and decentralized webworks, frontend complexity scales exponentially. You cannot manually orchestrate interfaces at that scale. You need systems that synthesize themselves. 
 
 When components are genuinely reusable and boundaries are absolute, AI agents can dynamically assemble **Templates** and **Organisms** on the fly based on real-time user intent. The discipline of Atomic Design becomes the foundational protocol that allows machines to build scalable, automated interfaces without constant human intervention.
+
+```meta
+title: "Atomic Design is a Discipline, Not a Pattern"
+date: 2026-07-07
+type: article
+tags: [atomic-design, architecture, frontend, ai, agentic-workflows]
+summary: "Most teams adopt Atomic Design as a naming convention. That's not what it is. Here is why strict boundaries are the prerequisite for AI-driven development."
+crosspost: true
+```

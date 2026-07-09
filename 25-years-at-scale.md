@@ -1,12 +1,3 @@
----
-title: "25 Years at Scale"
-date: 2026-07-07
-type: article
-tags: [career, engineering, reflection]
-summary: "What building massive-scale software for a quarter century actually teaches you."
-crosspost: true
----
-
 At year five you think you understand scale. At year twenty-five you realize scale isn't a technical problem.
 
 I've run teams that kept healthcare platforms alive through the night. Architected systems that quietly processed hundreds of millions of transactions without anyone noticing, which is the point. Built the infrastructure behind products used by people who never once thought about the pipes underneath.
@@ -18,3 +9,12 @@ What gets *harder* is the human layer. Communicating tradeoffs to executives who
 The real skill isn't distributed systems. It's translation, between business reality and technical truth, between what's being asked for and what's actually needed.
 
 25 years in, that's the work I want to keep doing. Preferably on things I own.
+
+```meta
+title: "25 Years at Scale"
+date: 2026-07-07
+type: article
+tags: [career, engineering, reflection]
+summary: "What building massive-scale software for a quarter century actually teaches you."
+crosspost: true
+```
