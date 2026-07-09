@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1851b2c323cc4bd7",
+            "id": "ce7cd86abae74260",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "glass.md",
+                "file": "Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "glass"
-            }
-          },
-          {
-            "id": "db42ba72ced3bea3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Basic Prompt Rules for Optimized Token Usage.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Basic Prompt Rules for Optimized Token Usage"
+              "title": "Untitled"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -109,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Basic Prompt Rules for Optimized Token Usage.md",
+                "file": "Untitled.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Basic Prompt Rules for Optimized Token Usage"
+              "title": "Backlinks for Untitled"
             }
           },
           {
@@ -128,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Basic Prompt Rules for Optimized Token Usage.md",
+                "file": "Untitled.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Basic Prompt Rules for Optimized Token Usage"
+              "title": "Outgoing links from Untitled"
             }
           },
           {
@@ -171,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Basic Prompt Rules for Optimized Token Usage.md",
+                "file": "Untitled.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Basic Prompt Rules for Optimized Token Usage"
+              "title": "Outline of Untitled"
             }
           }
         ]
@@ -197,10 +182,22 @@
       "bases:Create new base": false
     }
   },
-  "active": "db42ba72ced3bea3",
+  "active": "ce7cd86abae74260",
   "lastOpenFiles": [
-    "glass.md",
+    "personal/why-i-stopped-working-for-other-people.md",
+    "personal/hello-world.md",
+    "personal/hall-of-the-gods.md",
+    "personal",
+    "design/glass.md",
+    "design",
+    "tech/compass-an-app-platform-for-one.md",
+    "tech/atomic-design-is-a-discipline.md",
+    "tech/Basic Prompt Rules for Optimized Token Usage.md",
+    "tech/25-years-at-scale.md",
+    "tech",
     "Basic Prompt Rules for Optimized Token Usage.md",
+    "Untitled.md",
+    "glass.md",
     "hall-of-the-gods.md",
     "hello-world.md",
     "home.md"
