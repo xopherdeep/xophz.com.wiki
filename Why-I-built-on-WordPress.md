@@ -127,11 +127,12 @@ I did not build COMPASS and YouMeOS on WordPress in spite of its architecture. I
 
 It solved the hard, boring commodity problems of web software so I could spend my time building something truly original.
 
----
+
+```meta
 title: "Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)"
 description: "Why dismiss WordPress? When you strip away themes and visual builders, WordPress Core is a battle-tested, self-hosted BaaS microkernel with unmatched engineering leverage."
 slug: "why-i-built-on-wordpress"
 date: "2026-09-07"
 author: "Xophz"
 tags: ["Architecture", "WordPress", "Vue3", "WebDev", "SoftwareEngineering", "YouMeOS", "COMPASS"]
----
+```
