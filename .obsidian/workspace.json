@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "3bffc8054cfb0641",
+        "id": "f34720d334ee7d49",
         "type": "tabs",
         "children": [
           {
-            "id": "ce7cd86abae74260",
+            "id": "bb851275001d792f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "story time/Chapter X - It was a dark and stormy night....md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Chapter X - It was a dark and stormy night..."
+              "title": "New tab"
             }
           }
         ]
@@ -41,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -94,7 +92,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "story time/Chapter X - It was a dark and stormy night....md",
+                "file": "home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +102,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Chapter X - It was a dark and stormy night..."
+              "title": "Backlinks"
             }
           },
           {
@@ -113,12 +111,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "story time/Chapter X - It was a dark and stormy night....md",
+                "file": "Do you think AI wrote this, or nah...?.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Chapter X - It was a dark and stormy night..."
+              "title": "Outgoing links from Do you think AI wrote this, or nah...?"
             }
           },
           {
@@ -156,13 +154,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "story time/Chapter X - It was a dark and stormy night....md",
+                "file": "Do you think AI wrote this, or nah...?.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Chapter X - It was a dark and stormy night..."
+              "title": "Outline of Do you think AI wrote this, or nah...?"
             }
           }
         ]
@@ -182,8 +180,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "ce7cd86abae74260",
+  "active": "d9785210a85ad1a6",
   "lastOpenFiles": [
+    "Do you think AI wrote this, or nah...?.md",
+    "story time/Chapter X - It was a dark and stormy night....md",
     "story time",
     "personal/why-i-stopped-working-for-other-people.md",
     "personal/hello-world.md",
@@ -197,7 +197,6 @@
     "tech/25-years-at-scale.md",
     "tech",
     "Basic Prompt Rules for Optimized Token Usage.md",
-    "story time/Chapter X - It was a dark and stormy night....md",
     "glass.md",
     "hall-of-the-gods.md",
     "hello-world.md",
