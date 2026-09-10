@@ -32,3 +32,12 @@ Buuuuut. If I'm being honest. The internal dialog is for comedic affect. If not 
 
 In a Napolian Dynamite voice.
 "Stop telling me what to do! Gaaaahh!"
+
+```meta
+title: "Chapter X: It Was a Dark and Stormy Night..."
+date: "2026-07-10"
+type: article
+tags: [story, reflection, creative, pda]
+summary: "Exploring the stormy weather of a creative mind, hyper-focus, and internal autonomy."
+crosspost: false
+```

@@ -17,3 +17,12 @@ Here is a set of rules that seem like they may already be trained to do this, bu
 - **NEVER** ask the AI to rewrite or echo the original prompt back to you.
   
 - **ALWAYS** combine multiple small tasks into a single prompt to reduce the token overhead of back-and-forth messages.
+
+```meta
+title: "Basic Prompt Rules for Optimized Token Usage"
+date: "2026-07-08"
+type: article
+tags: [ai, prompting, optimization, tokens, system-directives]
+summary: "Core rules and constraints for optimizing context and token usage when communicating with AI models."
+crosspost: false
+```

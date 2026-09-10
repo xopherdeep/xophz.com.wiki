@@ -131,8 +131,11 @@ It solved the hard, boring commodity problems of web software so I could spend m
 ```meta
 title: "Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)"
 description: "Why dismiss WordPress? When you strip away themes and visual builders, WordPress Core is a battle-tested, self-hosted BaaS microkernel with unmatched engineering leverage."
+summary: "Why dismiss WordPress? When you strip away themes and visual builders, WordPress Core is a battle-tested, self-hosted BaaS microkernel with unmatched engineering leverage."
 slug: "why-i-built-on-wordpress"
 date: "2026-09-07"
+type: article
 author: "Xophz"
 tags: ["Architecture", "WordPress", "Vue3", "WebDev", "SoftwareEngineering", "YouMeOS", "COMPASS"]
+crosspost: true
 ```

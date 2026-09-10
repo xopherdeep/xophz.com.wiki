@@ -20,3 +20,12 @@
 - Created `useCompassPlugins` composable containing the catalog of 30+ Xophz-COMPASS plugins and network sync handlers.
 - Created `useSparks` composable containing the directory of 50+ YouMeOS Sparks and live endpoint sync.
 - Updated global navigation in `app.vue` and `useProfileData.ts` to include **Compass** and **Sparks** links across desktop header, mobile drawer, and bottom app bar.
+
+```meta
+title: "Platform Changelog"
+date: "2026-09-09"
+type: article
+tags: [changelog, platform, updates, releases]
+summary: "Chronological record of feature additions, architectural migrations, and release milestones for xophz.com."
+crosspost: false
+```
