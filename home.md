@@ -4,11 +4,11 @@ Welcome to the xophz.com wiki and digital knowledge garden. This page serves as 
 
 ## Chronological Index
 
-- **2026-09-09**: [Platform Changelog](CHANGELOG) - Chronological record of feature additions, architectural migrations, and release milestones.
-- **2026-09-09**: [Do You Think AI Wrote This, or Nah...?](Do-you-think-AI-wrote-this,-or-nah...?) - A genuine reflection on AI detection, human nuance, and internet reactions.
-- **2026-09-07**: [Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)](Why-I-built-on-WordPress) - Stripping away visual builders to leverage WordPress Core as a battle-tested BaaS microkernel.
-- **2026-07-10**: [Chapter X: It Was a Dark and Stormy Night...](<story time/Chapter X - It was a dark and stormy night...>) - Exploring the stormy weather of a creative mind, hyper-focus, and internal autonomy.
-- **2026-07-08**: [Basic Prompt Rules for Optimized Token Usage](<tech/Basic Prompt Rules for Optimized Token Usage>) - Core constraints and techniques for optimizing context and token usage with AI models.
+- **2026-09-09**: [Platform Changelog](changelog) - Chronological record of feature additions, architectural migrations, and release milestones.
+- **2026-09-09**: [Do You Think AI Wrote This, or Nah...?](do-you-think-ai-wrote-this-or-nah...) - A genuine reflection on AI detection, human nuance, and internet reactions.
+- **2026-09-07**: [Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)](why-i-built-on-wordpress) - Stripping away visual builders to leverage WordPress Core as a battle-tested BaaS microkernel.
+- **2026-07-10**: [Chapter X: It Was a Dark and Stormy Night...](story-time/chapter-x-it-was-a-dark-and-stormy-night...) - Exploring the stormy weather of a creative mind, hyper-focus, and internal autonomy.
+- **2026-07-08**: [Basic Prompt Rules for Optimized Token Usage](tech/basic-prompt-rules-for-optimized-token-usage) - Core constraints and techniques for optimizing context and token usage with AI models.
 - **2026-07-07**: [25 Years at Scale](tech/25-years-at-scale) - Hard-earned lessons from a quarter century of designing and operating large-scale systems.
 - **2026-07-07**: [Atomic Design is a Discipline, Not a Pattern](tech/atomic-design-is-a-discipline) - Strict structural boundaries as the prerequisite for AI-driven component synthesis.
 - **2026-07-07**: [COMPASS: An App Platform for One](tech/compass-an-app-platform-for-one) - Local-first personal operating system and unified engineering workspace.
@@ -21,12 +21,12 @@ Welcome to the xophz.com wiki and digital knowledge garden. This page serves as 
 ### Architecture & Engineering
 - [25 Years at Scale](tech/25-years-at-scale)
 - [Atomic Design is a Discipline, Not a Pattern](tech/atomic-design-is-a-discipline)
-- [Basic Prompt Rules for Optimized Token Usage](<tech/Basic Prompt Rules for Optimized Token Usage>)
+- [Basic Prompt Rules for Optimized Token Usage](tech/basic-prompt-rules-for-optimized-token-usage)
 - [COMPASS: An App Platform for One](tech/compass-an-app-platform-for-one)
-- [Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)](Why-I-built-on-WordPress)
+- [Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)](why-i-built-on-wordpress)
 
 ### Platform & Updates
-- [Platform Changelog](CHANGELOG)
+- [Platform Changelog](changelog)
 
 ### Design & Systems
 - [Glass](design/glass)
@@ -36,8 +36,8 @@ Welcome to the xophz.com wiki and digital knowledge garden. This page serves as 
 - [Hello, World](personal/hello-world)
 
 ### Creative & Reflections
-- [Chapter X: It Was a Dark and Stormy Night...](<story time/Chapter X - It was a dark and stormy night...>)
-- [Do You Think AI Wrote This, or Nah...?](Do-you-think-AI-wrote-this,-or-nah...?)
+- [Chapter X: It Was a Dark and Stormy Night...](story-time/chapter-x-it-was-a-dark-and-stormy-night...)
+- [Do You Think AI Wrote This, or Nah...?](do-you-think-ai-wrote-this-or-nah...)
 
 ```meta
 title: "Documentation Wiki"
