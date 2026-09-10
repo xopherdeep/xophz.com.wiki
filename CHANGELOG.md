@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## [2026-09-09]
+
+### Added
+- **YouMeOS Sparks Suite Redesign**: Redesigned `/sparks` following the Quantum Table-of-Contents architecture (`MSparksHero`, `MSparksCatalog`, `CompassSparkModal`).
+- **56+ Authentic YouMeOS Sparks**: Implemented modular data catalog (`app/data/sparks/`) covering all authentic sparks from YouMeOS/Eumaeus across 7 categories (`Gateways`, `Gadgets`, `Goodies`, `Games`, `System`, `VIP`, `WebSparks`).
+- **Direct Standalone PWA Deep-Links**: Configured all spark launch links to open in direct PWA mode (`https://www.youmeos.com/spark/:id/?fullspark=true`), bypassing the desktop OS chrome for standalone execution.
+- **REST Catalog Synchronization**: Integrated live REST catalog sync in `useSparks` querying `https://www.youmeos.com/wp-json/xophz/v1/sparks` with static fallback.
+- **Native SVG Assets**: Deployed 140+ native spark vector SVGs into `/public/icons/sparks/` for crisp 1:1 parity with the OS.
+- **Luminescent Brand Color Glows**: Replaced dark directional backdrop shadows with omnidirectional, luminous glow filters (`drop-shadow(0 0 14px color)`) matching each spark's individual brand color on cards and modal artwork.
+- **Interactive Card Theming**: Dynamically tinted card hover borders, halos, and title hover colors using each spark's brand color token.
+
 ## [2026-08-03]
 
 ### Added
