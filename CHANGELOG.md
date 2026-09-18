@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [2026-09-12]
+
+### Changed
+- **Card Vault Commercial Pricing Alignment**: Updated Card Vault catalog entry in `compassCatalog.ts` to Option C pricing ($99/yr) and updated market equivalent comparison to Card Dealer Pro / BinderPOS.
+
 ## [2026-09-09]
 
 ### Added
