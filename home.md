@@ -4,6 +4,7 @@ Welcome to the xophz.com wiki and digital knowledge garden. This page serves as 
 
 ## Chronological Index
 
+- **2026-09-18**: [The SaaSpocalypse: Why I Built an Operating System to Kill the Subscription Trap](/posts/tech/the-saaspocalypse) - Replacing rent-seeking multi-seat SaaS with a sovereign, AI-accelerated operating system.
 - **2026-09-09**: [Platform Changelog](/posts/changelog) - Chronological record of feature additions, architectural migrations, and release milestones.
 - **2026-09-09**: [Do You Think AI Wrote This, or Nah...?](/posts/do-you-think-ai-wrote-this-or-nah...) - A genuine reflection on AI detection, human nuance, and internet reactions.
 - **2026-09-07**: [Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)](/posts/why-i-built-on-wordpress) - Stripping away visual builders to leverage WordPress Core as a battle-tested BaaS microkernel.
@@ -23,6 +24,7 @@ Welcome to the xophz.com wiki and digital knowledge garden. This page serves as 
 - [Atomic Design is a Discipline, Not a Pattern](/posts/tech/atomic-design-is-a-discipline)
 - [Basic Prompt Rules for Optimized Token Usage](/posts/tech/basic-prompt-rules-for-optimized-token-usage)
 - [COMPASS: An App Platform for One](/posts/tech/compass-an-app-platform-for-one)
+- [The SaaSpocalypse: Why I Built an Operating System to Kill the Subscription Trap](/posts/tech/the-saaspocalypse)
 - [Why I Built an Operating System on Top of WordPress (And Why You're Wrong to Hate It)](/posts/why-i-built-on-wordpress)
 
 ### Platform & Updates
@@ -41,7 +43,7 @@ Welcome to the xophz.com wiki and digital knowledge garden. This page serves as 
 
 ```meta
 title: "Documentation Wiki"
-date: "2026-09-10"
+date: "2026-09-18"
 type: short
 tags: [wiki, docs, home, table-of-contents]
 summary: "Running table of contents and publication index for xophz.com blog posts, devlogs, and wiki notes."
