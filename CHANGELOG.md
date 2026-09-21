@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [2026-09-18]
+
+### Added
+- **Online Showcase Links**: Added live web app and online portal links across 9 plugin catalog entries (`nook-phone`, `xp-engine`, `kitchen-synk`, `glowitheflow`, `yellow-links`, `fresh-mints`, `phone`, `youmeos`, and `midnight-nerd`).
+- **Midnight Nerd YouMeOS Spark Link**: Configured deep link for Midnight Nerd to launch as a standalone YouMeOS spark.
+
 ## [2026-09-12]
 
 ### Changed
